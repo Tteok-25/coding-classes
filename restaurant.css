@@ -1,0 +1,53 @@
+.container {
+    background-color: #2e0854;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #f5f5d3;
+    text-align: center;
+    padding: 20px;
+}
+
+.Title {
+    color: #ffd700;
+    font-family: georgia, serif;
+    font-size: 2.5em;
+    text-shadow: 0 0 10px #ff8c00;
+}
+
+.titles {
+    color: #ff8c00;
+    margin-top: 40px;
+    text-decoration: underline;
+    font-family: georgia, serif;
+}
+
+.subtitle {
+    font-size: 1em;
+    color: #ffa500;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.li {
+    margin: 10px;
+    font-size: 1.2em;
+    transition: color 0.3s ease, transform 0.3s ease;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.li:hover {
+    color: #32cd32;
+    transform: scale(1.1);
+    text-shadow: 0 0 8px #1e90ff;
+}
+
+.萌物 {
+    width: 250px;
+    height: 250px;
+    float: right;
+    margin-left: 20px;
+    box-shadow:#ff8c00;
+}
+
+.萌物:hover {
+    transform: scale(1.2);
+}
